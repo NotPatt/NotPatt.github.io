@@ -104,17 +104,16 @@
       <div class="project-list">
         <article class="project-card featured-project">
           <div class="project-topline"><span class="project-type">FEATURED • WORKFLOW / CRM AUTOMATION</span><span class="project-status status-academic">TESTED LOCALLY</span></div>
-          <div class="project-content">
-            <div>
               <h3>Automated Lead Follow-Up System</h3>
               <p class="project-subtitle">Rule-based follow-up eligibility and personalized previews</p>
               <p>Built an n8n workflow for a fictional web development agency that reads lead records from Google Sheets, checks account status and follow-up timing, validates email addresses, prevents same-day duplicate follow-ups, and enforces a maximum follow-up count of three. Eligible leads receive personalized email subject/body previews, and tracking fields are updated during the simulation.</p>
               <div class="project-tags"><span>n8n</span><span>Google Sheets</span><span>JavaScript Expressions</span><span>Business Rules</span><span>CRM Automation</span></div>
-            </div>
-            <div class="project-visual visual-learning">
-              <div class="mock-dashboard"><div class="mock-bar"></div><div class="mock-title">Follow-up Workflow</div><div class="mock-stat-row"><div><small>Eligible</small><b>2 leads</b></div><div><small>Excluded</small><b>1 closed</b></div></div><div class="mock-chart"><i style="height:30%"></i><i style="height:70%"></i><i style="height:45%"></i><i style="height:85%"></i><i style="height:60%"></i><i style="height:95%"></i></div><div class="mock-line"></div></div>
-            </div>
-          </div>
+<div class="gallery">
+<figure class="shot shot-wide"><a href="assets/automation/follow-up-workflow.jpg"><img src="assets/automation/follow-up-workflow.jpg" width="1704" height="859" loading="lazy" alt="n8n canvas of the follow-up workflow with branches for closed accounts, invalid emails, duplicates and the follow-up limit"></a><figcaption>Full workflow after a test run: two leads reach the preview and sheet update; one closed account is excluded.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/crm-before.jpg"><img src="assets/automation/crm-before.jpg" width="858" height="142" loading="lazy" alt="Google Sheets CRM before the run, with follow-up counts of 0, 1 and 0"></a><figcaption>Before: dummy CRM data.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/crm-after.jpg"><img src="assets/automation/crm-after.jpg" width="866" height="164" loading="lazy" alt="Google Sheets CRM after the run, with two leads dated 2026-12-30 and counts of 1 and 2"></a><figcaption>After: two eligible leads updated; the closed lead is unchanged.</figcaption></figure>
+<figure class="shot shot-wide"><a href="assets/automation/follow-up-email-preview.jpg"><img src="assets/automation/follow-up-email-preview.jpg" width="733" height="253" loading="lazy" alt="Generated follow-up message addressed to Alex Santos about Website Development"></a><figcaption>Personalized email preview. It was generated, not sent.</figcaption></figure>
+</div>
           <div class="project-note"><b>Verified:</b> two eligible dummy leads reached the preview step; a Closed account was excluded; Last Follow-up and Follow-up Count were updated in Google Sheets. <b>Limitation:</b> email previews only, no Gmail sending or live CRM connection; no AI is used.</div>
         </article>
         <article class="project-card">
@@ -126,6 +125,14 @@
             <span><b>Successful submission</b> Valid new lead added to Google Sheets, Gmail notification sent, and success JSON returned.</span>
             <span><b>Rejected submissions</b> Invalid email returned HTTP 400; duplicate email was rejected without another row or notification.</span>
           </div>
+<div class="gallery gallery-three">
+<figure class="shot shot-wide"><a href="assets/automation/lead-capture-workflow.jpg"><img src="assets/automation/lead-capture-workflow.jpg" width="1711" height="830" loading="lazy" alt="n8n lead capture workflow with the successful path highlighted from Webhook to Respond to Webhook"></a><figcaption>Full workflow, showing a successful run.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/successful-lead-test.jpg"><img src="assets/automation/successful-lead-test.jpg" width="748" height="380" loading="lazy" alt="PowerShell request returning success True, Lead received successfully"></a><figcaption>Valid lead accepted.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/google-sheets-record.jpg"><img src="assets/automation/google-sheets-record.jpg" width="633" height="262" loading="lazy" alt="Google Sheets row for Alex Santos, alex@example.com, Website Development"></a><figcaption>Lead record saved.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/gmail-notification.jpg"><img src="assets/automation/gmail-notification.jpg" width="383" height="205" loading="lazy" alt="Gmail message listing the lead name, service and email, marked as sent by n8n"></a><figcaption>Gmail notification received.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/duplicate-rejection-test.jpg"><img src="assets/automation/duplicate-rejection-test.jpg" width="807" height="327" loading="lazy" alt="PowerShell request returning success False with a duplicate email message"></a><figcaption>Repeated email rejected.</figcaption></figure>
+<figure class="shot "><a href="assets/automation/invalid-email-test.jpg"><img src="assets/automation/invalid-email-test.jpg" width="1047" height="259" loading="lazy" alt="PowerShell request with email set to wala returning a validation error"></a><figcaption>Invalid email “wala” rejected.</figcaption></figure>
+</div>
           <div class="project-note"><b>Limitation:</b> tested locally using dummy data, not publicly deployed. Production use would need stronger concurrency protection, authentication, rate limiting, and monitoring.</div>
         </article>
       </div>
@@ -153,6 +160,7 @@
     </section>
   </main>
   <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">{"</span> <span>dev<span class="accent">.portfolio</span></span></a><span>Designed & built with curiosity. © <span id="year"></span></span><a href="#home">BACK TO TOP ↑</a></footer>
+  <dialog class="lightbox" aria-label="Enlarged screenshot"><form method="dialog"><button>Close</button></form><div><img alt=""></div><p></p></dialog>
   <script src="script.js"></script>
 </body>
 </html>
