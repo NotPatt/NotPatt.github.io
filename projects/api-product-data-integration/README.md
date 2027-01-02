@@ -30,6 +30,16 @@ Rounded to two decimal places, the discounted price is **8.94**.
 
 The calculation is an example of the transformation logic. The actual output depends on the product data returned by the API and the expressions configured in the workflow.
 
+## Example output
+
+The workflow produced the following sample row when processing product ID 1:
+
+| Product ID | Product Name | Original Price | Discount Percentage | Discounted Price | Processed At |
+|---:|---|---:|---:|---:|---|
+| 1 | Essence Mascara Lash Princess | 9.99 | 10.48 | 8.943048 | 2027-01-01-15:02:29 |
+
+This is an example execution result recorded in Google Sheets. The discounted price is shown at the precision returned by the workflow, rather than rounded to two decimal places.
+
 ## How to try it
 
 1. Import the workflow JSON into your own n8n instance, if a sanitized export is provided alongside this README.
