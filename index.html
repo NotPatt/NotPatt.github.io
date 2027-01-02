@@ -137,6 +137,18 @@
         </article>
       </div>
         <article class="project-card">
+          <div class="project-topline"><span class="project-type">API INTEGRATION • DATA TRANSFORMATION</span><span class="project-status status-practice">PROTOTYPE TESTED</span></div>
+          <h3>API Product Data Integration</h3>
+          <p class="project-subtitle">HTTP API → data transformation → Google Sheets</p>
+          <p>Built an n8n prototype that requests sample product data from the DummyJSON API, transforms the response into spreadsheet-ready fields, calculates a discounted price, and writes the result to Google Sheets. The workflow includes separate error-handling paths for API request failures and Google Sheets write failures.</p>
+          <div class="project-tags"><span>n8n</span><span>HTTP Request</span><span>REST API</span><span>JSON</span><span>Data Transformation</span><span>Google Sheets</span><span>Error Handling</span></div>
+          <div class="project-details">
+            <span><b>Data processing</b> Maps API product fields and calculates the discounted price from the returned price and discount percentage.</span>
+            <span><b>Failure handling</b> Includes error paths for API and spreadsheet operations so failures can be handled separately from the normal path.</span>
+          </div>
+          <div class="project-note"><b>Prototype limitation:</b> uses a manually triggered workflow, a fixed sample product endpoint, and DummyJSON test data. It demonstrates API integration and transformation logic, not a live client API or automated product feed.</div>
+        </article>
+        <article class="project-card">
           <div class="project-topline"><span class="project-type">AI-POWERED • LEAD RESPONSE AUTOMATION</span><span class="project-status status-practice">DEMO AVAILABLE</span></div>
           <h3>AI-Powered Lead Reply Automation</h3>
           <p class="project-subtitle">Google Forms responses → Gemini-generated replies → Gmail → Google Sheets</p>
